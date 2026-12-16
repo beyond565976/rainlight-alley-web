@@ -9,10 +9,28 @@
       type="image/svg+xml"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1324'/%3E%3Cellipse cx='32' cy='34' rx='16' ry='20' fill='%23ff8a36'/%3E%3Crect x='24' y='11' width='16' height='5' rx='2' fill='%232e1a10'/%3E%3Crect x='25' y='52' width='14' height='4' rx='2' fill='%232e1a10'/%3E%3C/svg%3E"
     />
-    <script type="module" crossorigin src="/rainlight-alley-web/assets/index-BessYMdd.js"></script>
+    <script type="module" crossorigin src="/rainlight-alley-web/assets/index-DsdZf10f.js"></script>
     <link rel="stylesheet" crossorigin href="/rainlight-alley-web/assets/index-DbfLjFwY.css">
   </head>
   <body>
+    <style>
+      #splash { position:fixed; inset:0; z-index:2147483647; display:grid; place-items:center; align-content:center;
+        background:radial-gradient(ellipse at 50% 42%, #29365c, #0b1226 78%); color:#ffe6c3; font:15px/1.6 system-ui,sans-serif }
+      #splash svg { width:104px; height:104px; margin-bottom:18px; color:#ff9951; animation:splashMotion 1.5s ease-in-out infinite alternate }
+      #splash strong { font-size:clamp(22px,6vw,32px); letter-spacing:.08em; margin-bottom:8px }
+      #splash a { position:absolute; top:calc(50% + 120px); color:inherit; visibility:hidden; animation:splashRetry 0s 15s forwards }
+      @keyframes splashMotion { to { transform:translateY(-7px) } }
+      @keyframes splashRetry { to { visibility:visible } }
+      @media (prefers-reduced-motion: reduce) { #splash svg { animation:none } }
+    </style>
+    <div id="splash" role="status">
+      <svg viewBox="0 0 100 100" aria-hidden="true" fill="currentColor" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path fill="none" d="M24 84V27Q24 12 40 12H62V26M13 39l-5 10m79-27-5 10m5 29-5 10M44 67l-5 10"/><path d="M43 39L53 26H71L81 39ZM52 46H72Q62 72 52 46"/>
+      </svg>
+      <strong>雨夜小巷</strong>
+      <span>正在点亮巷灯…</span>
+      <a href="">加载太久？重新打开</a>
+    </div>
     <div id="app">
       <canvas id="scene-canvas" aria-label="雨夜小巷 3D 微缩场景"></canvas>
 
