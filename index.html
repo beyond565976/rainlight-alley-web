@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>雨夜小巷 · Rainlight Alley</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1324'/%3E%3Cellipse cx='32' cy='34' rx='16' ry='20' fill='%23ff8a36'/%3E%3Crect x='24' y='11' width='16' height='5' rx='2' fill='%232e1a10'/%3E%3Crect x='25' y='52' width='14' height='4' rx='2' fill='%232e1a10'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="/rainlight-alley-web/assets/index-BessYMdd.js"></script>
+    <link rel="stylesheet" crossorigin href="/rainlight-alley-web/assets/index-DbfLjFwY.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene-canvas" aria-label="雨夜小巷 3D 微缩场景"></canvas>
+
+      <header class="hud-title">
+        <div class="title-row">
+          <h1>雨夜小巷</h1>
+          <span class="subtitle">RAINLIGHT ALLEY</span>
+        </div>
+        <p class="story-caption" id="story-caption">雨夜深处，最后一家暖灯小馆仍在等晚归人</p>
+      </header>
+
+      <div class="hud-toast" id="hud-toast" aria-live="polite"></div>
+
+      <aside class="hud-controls">
+        <button id="btn-invite" class="btn-primary" type="button" data-action="invite">
+          <span class="btn-dot"></span>
+          <span id="btn-invite-label">点亮迎客灯</span>
+        </button>
+        <div class="hud-subrow">
+          <button id="btn-rain" class="btn-ghost" type="button" title="切换雨势">阵雨</button>
+          <button id="btn-audio" class="btn-ghost" type="button" title="雨声与门铃音效">静音</button>
+          <button id="btn-reset-cam" class="btn-ghost" type="button" title="重置视角">回主景</button>
+        </div>
+      </aside>
+
+      <footer class="hud-hint" id="hud-hint">
+        拖拽旋转 · 滚轮缩放 · 点击小店红灯笼、雨中旅人、小猫或霓虹招牌互动
+      </footer>
+    </div>
+
+  </body>
+</html>
